@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="login-page">
+    <div class="form">
+        <form action="/cadastro-usuario" method="post">
+            <h3>Cadastrar Usuário</h3>
+            <input type="text" name="nome_completo" placeholder="Nome Completo" required />
+            <input type="text" name="rg" placeholder="RG (ex: 123456789)" required />
+            <input type="password" name="senha" placeholder="Senha" required />
+            <button type="submit">Cadastrar</button>
+            <p class="message"><a href="/">← Voltar ao login</a></p>
+        </form>
+    </div>
+</div>
+</body>
+</html>
